@@ -136,6 +136,14 @@
       "name": "xboxlive",
       "description": "CDN for Xbox Live",
       "domain_files": ["xboxlive.txt"]
+    },
+        {
+      "name": "gameloop",
+      "description": "GameLoop and Tencent mobile emulator downloads",
+      "domain_files": [
+        "gameloop.txt"
+      ]
     }
+
   ]
 }
