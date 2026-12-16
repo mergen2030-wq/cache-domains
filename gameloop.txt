@@ -1,0 +1,7 @@
+dldir1.qq.com
+s.gameloop.fun
+gameloop.mobi
+filecdn.igamecj.com
+file.igamecj.com
+pubgmpdrcdn.intlgame.com
+*.tencent-cloud.net
