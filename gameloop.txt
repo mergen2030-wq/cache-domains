@@ -5,3 +5,7 @@ filecdn.igamecj.com
 file.igamecj.com
 pubgmpdrcdn.intlgame.com
 *.tencent-cloud.net
+igamecj.com
+proximabeta.com
+cdnpubg.com
+gcloudsdk.com
